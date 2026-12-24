@@ -4,7 +4,7 @@ Un petit logiciel en Python pour gérer une université : ses facultés, ses dé
 
 ![L'interface, avec les étudiants de L1 et leur moyenne](images/interface.png)
 
-C'est mon premier projet en programmation objet. Je l'ai écrit en 2024 comme projet final d'un cours de Python, en ligne de commande. Je l'ai repris en 2026 pour séparer les classes de l'affichage et ajouter une interface graphique.
+C'est mon premier projet en programmation objet. Je l'ai écrit en juillet 2024 comme projet final d'un cours de Python, avec une première interface graphique. Je l'ai repris en 2026 pour séparer les classes de l'affichage et refaire l'interface.
 
 ## Ce qu'il fait
 
